@@ -166,8 +166,9 @@ GitHub repository of the PySWIP package: https://github.com/yuce/pyswip (this li
 
 ## Status and limitations
 
+- The MuJoCo example was verified on 1 December 2026 from a fresh clone in a clean virtual environment (macOS arm64, Python 3.11, mujoco 4.1.0, installed from `mujoco_example/requirements.txt`): the headless run and the `--record` run both pass. With the viewer (`mjpython mujoco_example/run.py --view`) it was run once and passed.
 - This is research code. The OWL files and Prolog predicates are the main content; there is no installable package.
-- The MuJoCo example was run with Python 3.11, MuJoCo 4.0.1 and rdflib 7.6.0 on macOS (arm64), headless and with video recording. Its interactive viewer option (`--view`) was not run. Its limits are listed in [mujoco_example/README.md](mujoco_example/README.md).
+- The MuJoCo example was run with Python 3.11, MuJoCo 4.0.1 and rdflib 7.6.0 on macOS (arm64), headless and with video recording. Its limits are listed in [mujoco_example/README.md](mujoco_example/README.md).
 - The Prolog files and `tests/test_query.py` were not run in that environment, because SWI-Prolog and PySWIP were not installed there. The notes above on paths, namespaces and predicates come from reading the files.
 - The ontology names the robot `Kinova` without a model. The MuJoCo example uses a Kinova Gen3 with a Robotiq 2F-85 gripper, which is a choice made for the example.
 - The OWL files import each other by IRI (`organizing_table.owl` imports `trust_architecture.owl`, which imports DUL). When working offline, load the local files explicitly, as `mujoco_example/trust_kb.py` does.
