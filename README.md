@@ -61,3 +61,12 @@ Link for INSTALLATION of PySWIP steps: https://github.com/yuce/pyswip/blob/maste
 
 GitHub repository link for PySWIP package: https://github.com/yuce/pyswip This link provides more example python codes and .pl files
 
+
+# MuJoCo example
+
+`mujoco_example/` contains a runnable simulation of the wineglass handover from `owl/organizing_table.owl` with a Kinova Gen3 arm and a Robotiq 2F-85 gripper in MuJoCo. It asserts the observed facts with the ontology's classes and properties, queries them with Python versions of the predicates in `prolog/orgTab.pl` (SWI-Prolog is not required) and prints the resulting trust or distrust interpretation for three conditions.
+
+    pip install -r mujoco_example/requirements.txt
+    python mujoco_example/run.py
+
+See [mujoco_example/README.md](mujoco_example/README.md) for details and limits.
